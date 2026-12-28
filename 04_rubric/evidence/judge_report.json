@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-28T10:22:48.142Z",
+  "problem_id": 10134,
+  "suite": "pulsetrack_core_judge_and_charts",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "id": "QUANT-01A",
+      "name": "Perfect boundary (±35ms)",
+      "passed": true,
+      "detail": {
+        "windows": {
+          "PERFECT": 35,
+          "GOOD": 80,
+          "BAD": 130,
+          "MISS": 130,
+          "HOLD_RELEASE_TOLERANCE": 100,
+          "HOLD_TICK_MS": 120
+        },
+        "tested": [
+          0,
+          35,
+          -35
+        ]
+      }
+    },
+    {
+      "id": "QUANT-01B",
+      "name": "Good boundary (±36ms..±80ms)",
+      "passed": true,
+      "detail": {
+        "tested": [
+          36,
+          -36,
+          80,
+          -80
+        ]
+      }
+    },
+    {
+      "id": "QUANT-01C",
+      "name": "Bad boundary (±81ms..±130ms)",
+      "passed": true,
+      "detail": {
+        "tested": [
+          81,
+          -81,
+          130,
+          -130
+        ]
+      }
+    },
+    {
+      "id": "QUANT-01D",
+      "name": "Miss boundary (±135ms)",
+      "passed": true,
+      "detail": {
+        "tested": [
+          131,
+          135,
+          -135
+        ]
+      }
+    },
+    {
+      "id": "QUANT-01E",
+      "name": "Combo accumulation, break on Bad/Miss, and S/A/B/C grading",
+      "passed": true,
+      "detail": {
+        "snapJudgements": {
+          "perfect": 1,
+          "good": 1,
+          "bad": 1,
+          "miss": 1
+        },
+        "maxCombo": 2,
+        "accuracy": 48.75
+      }
+    },
+    {
+      "id": "FUNC-03A",
+      "name": "Hold note sustain ticking, completion, and early-release combo break",
+      "passed": true,
+      "detail": {
+        "holdTicks": 4,
+        "scoreAfterH1": 1510,
+        "earlyReleaseJudgement": "bad"
+      }
+    },
+    {
+      "id": "FUNC-03B",
+      "name": "Chord simultaneous multi-lane hit & audioOffset shifting",
+      "passed": true,
+      "detail": {
+        "lane0Delta": 0,
+        "lane3Delta": 0,
+        "combo": 2
+      }
+    },
+    {
+      "id": "QUANT-02",
+      "name": "All 3 original charts valid, zero overlap, byte-identical to 02_inputs, AutoPlay 100% S",
+      "passed": true,
+      "detail": [
+        {
+          "file": "01_neon_pulse_105bpm.json",
+          "bpm": 105,
+          "stats": {
+            "totalNotes": 46,
+            "tapNotes": 40,
+            "holdNotes": 6,
+            "chordGroups": 7
+          },
+          "autoPlayScore": 60810,
+          "autoPlayAccuracy": 100,
+          "autoPlayGrade": "S"
+        },
+        {
+          "file": "02_cyber_drift_128bpm.json",
+          "bpm": 128,
+          "stats": {
+            "totalNotes": 85,
+            "tapNotes": 76,
+            "holdNotes": 9,
+            "chordGroups": 12
+          },
+          "autoPlayScore": 120500,
+          "autoPlayAccuracy": 100,
+          "autoPlayGrade": "S"
+        },
+        {
+          "file": "03_hyper_rail_152bpm.json",
+          "bpm": 152,
+          "stats": {
+            "totalNotes": 105,
+            "tapNotes": 97,
+            "holdNotes": 8,
+            "chordGroups": 16
+          },
+          "autoPlayScore": 149850,
+          "autoPlayAccuracy": 100,
+          "autoPlayGrade": "S"
+        }
+      ]
+    }
+  ]
+}

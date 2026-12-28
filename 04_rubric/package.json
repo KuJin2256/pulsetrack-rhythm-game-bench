@@ -1,0 +1,15 @@
+{
+  "name": "pulsetrack-rubric-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated verification suite for PulseTrack B1 Visual Coding benchmark (#10134)",
+  "scripts": {
+    "verify:core": "node verify_rubric.mjs",
+    "verify:ui": "node verify_ui.mjs",
+    "verify:scope": "node check_scope_and_manifest.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

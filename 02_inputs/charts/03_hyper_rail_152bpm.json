@@ -1,0 +1,902 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "hyper_rail_152",
+  "title": "超导光轨 Hyper Rail",
+  "subtitle": "High-Speed Pulse · 密集交互流",
+  "difficulty": "EXPERT",
+  "bpm": 152,
+  "key": "E Minor",
+  "accentColor": "#fbbf24",
+  "synthProfile": {
+    "leadWave": "square",
+    "bassWave": "sawtooth",
+    "bars": 16,
+    "chordProgression": [
+      40,
+      48,
+      43,
+      47
+    ]
+  },
+  "durationMs": 25500,
+  "stats": {
+    "totalNotes": 105,
+    "tapNotes": 97,
+    "holdNotes": 8,
+    "chordGroups": 16
+  },
+  "notes": [
+    {
+      "id": "hyper_rail_152_n001",
+      "lane": 0,
+      "timeMs": 1579,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 64
+    },
+    {
+      "id": "hyper_rail_152_n002",
+      "lane": 1,
+      "timeMs": 1776,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67
+    },
+    {
+      "id": "hyper_rail_152_n003",
+      "lane": 2,
+      "timeMs": 1974,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n004",
+      "lane": 3,
+      "timeMs": 2171,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n005",
+      "lane": 2,
+      "timeMs": 2368,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "hyper_rail_152_n006",
+      "lane": 1,
+      "timeMs": 2566,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n007",
+      "lane": 0,
+      "timeMs": 2763,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67
+    },
+    {
+      "id": "hyper_rail_152_n008",
+      "lane": 3,
+      "timeMs": 2961,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n009",
+      "lane": 0,
+      "timeMs": 3158,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 64,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n010",
+      "lane": 3,
+      "timeMs": 3158,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n011",
+      "lane": 1,
+      "timeMs": 3553,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n012",
+      "lane": 2,
+      "timeMs": 3553,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n013",
+      "lane": 0,
+      "timeMs": 3947,
+      "type": "hold",
+      "durationMs": 592,
+      "midi": 72
+    },
+    {
+      "id": "hyper_rail_152_n014",
+      "lane": 2,
+      "timeMs": 4145,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n015",
+      "lane": 3,
+      "timeMs": 4342,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n016",
+      "lane": 1,
+      "timeMs": 4539,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n017",
+      "lane": 0,
+      "timeMs": 4737,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67
+    },
+    {
+      "id": "hyper_rail_152_n018",
+      "lane": 2,
+      "timeMs": 4934,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n019",
+      "lane": 1,
+      "timeMs": 5132,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "hyper_rail_152_n020",
+      "lane": 3,
+      "timeMs": 5329,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n021",
+      "lane": 2,
+      "timeMs": 5526,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n022",
+      "lane": 0,
+      "timeMs": 5724,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n023",
+      "lane": 3,
+      "timeMs": 5921,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 78
+    },
+    {
+      "id": "hyper_rail_152_n024",
+      "lane": 1,
+      "timeMs": 6118,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 75
+    },
+    {
+      "id": "hyper_rail_152_n025",
+      "lane": 0,
+      "timeMs": 6316,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 64,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n026",
+      "lane": 2,
+      "timeMs": 6316,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n027",
+      "lane": 1,
+      "timeMs": 6711,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n028",
+      "lane": 3,
+      "timeMs": 6711,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n029",
+      "lane": 3,
+      "timeMs": 7105,
+      "type": "hold",
+      "durationMs": 592,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n030",
+      "lane": 1,
+      "timeMs": 7303,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "hyper_rail_152_n031",
+      "lane": 0,
+      "timeMs": 7500,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67
+    },
+    {
+      "id": "hyper_rail_152_n032",
+      "lane": 2,
+      "timeMs": 7697,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n033",
+      "lane": 0,
+      "timeMs": 8092,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n034",
+      "lane": 1,
+      "timeMs": 8289,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "hyper_rail_152_n035",
+      "lane": 2,
+      "timeMs": 8487,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n036",
+      "lane": 3,
+      "timeMs": 8684,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n037",
+      "lane": 2,
+      "timeMs": 8882,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 78
+    },
+    {
+      "id": "hyper_rail_152_n038",
+      "lane": 1,
+      "timeMs": 9079,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 75
+    },
+    {
+      "id": "hyper_rail_152_n039",
+      "lane": 0,
+      "timeMs": 9276,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n040",
+      "lane": 1,
+      "timeMs": 9474,
+      "type": "hold",
+      "durationMs": 789,
+      "midi": 64
+    },
+    {
+      "id": "hyper_rail_152_n041",
+      "lane": 3,
+      "timeMs": 9671,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n042",
+      "lane": 0,
+      "timeMs": 9868,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n043",
+      "lane": 2,
+      "timeMs": 10066,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n044",
+      "lane": 0,
+      "timeMs": 10461,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n045",
+      "lane": 3,
+      "timeMs": 10461,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n046",
+      "lane": 1,
+      "timeMs": 10855,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n047",
+      "lane": 2,
+      "timeMs": 10855,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n048",
+      "lane": 2,
+      "timeMs": 11250,
+      "type": "hold",
+      "durationMs": 789,
+      "midi": 74
+    },
+    {
+      "id": "hyper_rail_152_n049",
+      "lane": 0,
+      "timeMs": 11447,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67
+    },
+    {
+      "id": "hyper_rail_152_n050",
+      "lane": 3,
+      "timeMs": 11645,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n051",
+      "lane": 1,
+      "timeMs": 11842,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n052",
+      "lane": 0,
+      "timeMs": 12237,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n053",
+      "lane": 3,
+      "timeMs": 12237,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n054",
+      "lane": 3,
+      "timeMs": 12632,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n055",
+      "lane": 2,
+      "timeMs": 12829,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n056",
+      "lane": 1,
+      "timeMs": 13026,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n057",
+      "lane": 0,
+      "timeMs": 13224,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n058",
+      "lane": 1,
+      "timeMs": 13421,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n059",
+      "lane": 2,
+      "timeMs": 13618,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n060",
+      "lane": 3,
+      "timeMs": 13816,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n061",
+      "lane": 1,
+      "timeMs": 14013,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n062",
+      "lane": 0,
+      "timeMs": 14211,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n063",
+      "lane": 2,
+      "timeMs": 14211,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n064",
+      "lane": 1,
+      "timeMs": 14605,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n065",
+      "lane": 3,
+      "timeMs": 14605,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n066",
+      "lane": 0,
+      "timeMs": 15000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n067",
+      "lane": 1,
+      "timeMs": 15197,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n068",
+      "lane": 2,
+      "timeMs": 15395,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n069",
+      "lane": 3,
+      "timeMs": 15592,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 88
+    },
+    {
+      "id": "hyper_rail_152_n070",
+      "lane": 0,
+      "timeMs": 15789,
+      "type": "hold",
+      "durationMs": 592,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n071",
+      "lane": 2,
+      "timeMs": 15987,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n072",
+      "lane": 3,
+      "timeMs": 16184,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n073",
+      "lane": 1,
+      "timeMs": 16579,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n074",
+      "lane": 2,
+      "timeMs": 16776,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n075",
+      "lane": 0,
+      "timeMs": 16974,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "hyper_rail_152_n076",
+      "lane": 3,
+      "timeMs": 17171,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81
+    },
+    {
+      "id": "hyper_rail_152_n077",
+      "lane": 0,
+      "timeMs": 17368,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n078",
+      "lane": 3,
+      "timeMs": 17368,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n079",
+      "lane": 1,
+      "timeMs": 17763,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n080",
+      "lane": 2,
+      "timeMs": 17763,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n081",
+      "lane": 3,
+      "timeMs": 18158,
+      "type": "hold",
+      "durationMs": 592,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n082",
+      "lane": 0,
+      "timeMs": 18355,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n083",
+      "lane": 1,
+      "timeMs": 18553,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 75
+    },
+    {
+      "id": "hyper_rail_152_n084",
+      "lane": 0,
+      "timeMs": 18947,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 64
+    },
+    {
+      "id": "hyper_rail_152_n085",
+      "lane": 2,
+      "timeMs": 19145,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71
+    },
+    {
+      "id": "hyper_rail_152_n086",
+      "lane": 1,
+      "timeMs": 19342,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n087",
+      "lane": 3,
+      "timeMs": 19539,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n088",
+      "lane": 2,
+      "timeMs": 19737,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n089",
+      "lane": 0,
+      "timeMs": 19934,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n090",
+      "lane": 3,
+      "timeMs": 20132,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n091",
+      "lane": 1,
+      "timeMs": 20329,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n092",
+      "lane": 0,
+      "timeMs": 20526,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n093",
+      "lane": 3,
+      "timeMs": 20526,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 84,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n094",
+      "lane": 1,
+      "timeMs": 20921,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n095",
+      "lane": 2,
+      "timeMs": 20921,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n096",
+      "lane": 0,
+      "timeMs": 21316,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "hyper_rail_152_n097",
+      "lane": 1,
+      "timeMs": 21513,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "hyper_rail_152_n098",
+      "lane": 2,
+      "timeMs": 21711,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "hyper_rail_152_n099",
+      "lane": 3,
+      "timeMs": 21908,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83
+    },
+    {
+      "id": "hyper_rail_152_n100",
+      "lane": 1,
+      "timeMs": 22105,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 75,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n101",
+      "lane": 2,
+      "timeMs": 22105,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 78,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n102",
+      "lane": 0,
+      "timeMs": 22500,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 71,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n103",
+      "lane": 3,
+      "timeMs": 22500,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 83,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n104",
+      "lane": 0,
+      "timeMs": 22895,
+      "type": "hold",
+      "durationMs": 987,
+      "midi": 64,
+      "chord": true
+    },
+    {
+      "id": "hyper_rail_152_n105",
+      "lane": 3,
+      "timeMs": 22895,
+      "type": "hold",
+      "durationMs": 987,
+      "midi": 76,
+      "chord": true
+    }
+  ]
+}

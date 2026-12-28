@@ -1,0 +1,174 @@
+{
+  "generated_at": "2026-12-28T10:23:18.284Z",
+  "problem_id": 10134,
+  "suite": "pulsetrack_playwright_e2e",
+  "viewport": "1280x720",
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "screenshots": [
+    "evidence/screenshots/01_title_chart_select.png",
+    "evidence/screenshots/02_gameplay_active_combo.png",
+    "evidence/screenshots/03_hold_chord_calibration.png",
+    "evidence/screenshots/04_results_autoplay_s_rank.png"
+  ],
+  "checks": [
+    {
+      "id": "VIS-01",
+      "name": "1280x720 zero overflow & non-blank stage canvas",
+      "passed": true,
+      "detail": {
+        "innerWidth": 1280,
+        "innerHeight": 720,
+        "scrollWidth": 1280,
+        "scrollHeight": 720,
+        "canvasW": 668,
+        "canvasH": 544,
+        "uniqueColorBuckets": 74
+      }
+    },
+    {
+      "id": "FUNC-01",
+      "name": "Chart switching updates BPM & active card highlight",
+      "passed": true,
+      "detail": {
+        "stateChartId": "cyber_drift_128",
+        "stateBpm": 128,
+        "c1Pressed": "false",
+        "c2Pressed": "true",
+        "c1Bg": "rgb(19, 30, 55)",
+        "c2Bg": "rgb(13, 43, 68)",
+        "c1Border": "rgb(31, 53, 83)",
+        "c2Border": "rgb(34, 205, 232)"
+      }
+    },
+    {
+      "id": "VIS-03A",
+      "name": "Scroll speed button active highlight toggles visibly",
+      "passed": true,
+      "detail": {
+        "scrollSpeed": 2,
+        "s15Pressed": "false",
+        "s20Pressed": "true",
+        "s15Bg": "rgb(21, 45, 69)",
+        "s20Bg": "rgb(33, 198, 225)"
+      }
+    },
+    {
+      "id": "FUNC-05A",
+      "name": "Audio offset calibration slider (-100..+100ms) and reset",
+      "passed": true,
+      "detail": {
+        "offsetAfterSet": {
+          "offsetMs": 25,
+          "readout": "+25 ms"
+        },
+        "offsetAfterReset": {
+          "offsetMs": 0,
+          "readout": "0 ms"
+        }
+      }
+    },
+    {
+      "id": "FUNC-02",
+      "name": "D/F/J/K keyboard input triggers real-time hits, score & timing ticks",
+      "passed": true,
+      "detail": {
+        "status": "playing",
+        "score": 4100,
+        "combo": 4,
+        "maxCombo": 4,
+        "judgements": {
+          "perfect": 4,
+          "good": 0,
+          "bad": 0,
+          "miss": 0
+        },
+        "tickCount": 4
+      }
+    },
+    {
+      "id": "FUNC-04",
+      "name": "Pause freezes timeline with highlight & Restart resets all state",
+      "passed": true,
+      "detail": {
+        "pauseBgBefore": "rgb(23, 37, 66)",
+        "tPaused1": {
+          "status": "paused",
+          "timeMs": 3080,
+          "pressed": "true",
+          "bg": "rgb(217, 119, 6)"
+        },
+        "tPaused2": 3080,
+        "afterRestart": {
+          "status": "playing",
+          "score": 0,
+          "combo": 0,
+          "judgements": {
+            "perfect": 0,
+            "good": 0,
+            "bad": 0,
+            "miss": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "VIS-03B",
+      "name": "AutoPlay toggle button displays clear active highlight",
+      "passed": true,
+      "detail": {
+        "autoBgBefore": "rgb(23, 37, 66)",
+        "autoHighlight": {
+          "autoPlay": true,
+          "pressed": "true",
+          "bg": "rgb(5, 150, 105)"
+        }
+      }
+    },
+    {
+      "id": "FUNC-03-UI",
+      "name": "Hold sustain ticks & Chord combo active in Cyber Drift",
+      "passed": true,
+      "detail": {
+        "chartId": "cyber_drift_128",
+        "audioOffsetMs": 15,
+        "combo": 10,
+        "holdTickCount": 2,
+        "score": 10650
+      }
+    },
+    {
+      "id": "QUANT-03",
+      "name": "Full AutoPlay run achieves 100% accuracy, 0 miss, S grade & results modal",
+      "passed": true,
+      "detail": {
+        "accuracy": 100,
+        "grade": "S",
+        "score": 60810,
+        "maxCombo": 46,
+        "totalNotes": 46,
+        "holdTickCount": 44,
+        "judgements": {
+          "perfect": 46,
+          "good": 0,
+          "bad": 0,
+          "miss": 0
+        },
+        "overlayVisible": true,
+        "isFrozen": true
+      }
+    },
+    {
+      "id": "QUANT-04",
+      "name": "Zero console.error and zero pageerror across entire E2E run",
+      "passed": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    }
+  ]
+}

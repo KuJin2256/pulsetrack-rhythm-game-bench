@@ -1,0 +1,734 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "cyber_drift_128",
+  "title": "赛博漂移 Cyber Drift",
+  "subtitle": "Electro Drive · 切分长按与双押",
+  "difficulty": "HARD",
+  "bpm": 128,
+  "key": "D Minor",
+  "accentColor": "#f472b6",
+  "synthProfile": {
+    "leadWave": "sawtooth",
+    "bassWave": "square",
+    "bars": 13,
+    "chordProgression": [
+      38,
+      46,
+      41,
+      48
+    ]
+  },
+  "durationMs": 25100,
+  "stats": {
+    "totalNotes": 85,
+    "tapNotes": 76,
+    "holdNotes": 9,
+    "chordGroups": 12
+  },
+  "notes": [
+    {
+      "id": "cyber_drift_128_n001",
+      "lane": 0,
+      "timeMs": 1406,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 62
+    },
+    {
+      "id": "cyber_drift_128_n002",
+      "lane": 2,
+      "timeMs": 1641,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n003",
+      "lane": 1,
+      "timeMs": 1875,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 65
+    },
+    {
+      "id": "cyber_drift_128_n004",
+      "lane": 3,
+      "timeMs": 2109,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n005",
+      "lane": 0,
+      "timeMs": 2344,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 62,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n006",
+      "lane": 3,
+      "timeMs": 2344,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n007",
+      "lane": 2,
+      "timeMs": 2813,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n008",
+      "lane": 1,
+      "timeMs": 3047,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n009",
+      "lane": 0,
+      "timeMs": 3281,
+      "type": "hold",
+      "durationMs": 703,
+      "midi": 65
+    },
+    {
+      "id": "cyber_drift_128_n010",
+      "lane": 2,
+      "timeMs": 3516,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 70
+    },
+    {
+      "id": "cyber_drift_128_n011",
+      "lane": 3,
+      "timeMs": 3750,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n012",
+      "lane": 1,
+      "timeMs": 4219,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n013",
+      "lane": 2,
+      "timeMs": 4219,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n014",
+      "lane": 3,
+      "timeMs": 4688,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n015",
+      "lane": 2,
+      "timeMs": 4922,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n016",
+      "lane": 1,
+      "timeMs": 5156,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n017",
+      "lane": 0,
+      "timeMs": 5391,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 65
+    },
+    {
+      "id": "cyber_drift_128_n018",
+      "lane": 0,
+      "timeMs": 5625,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 62,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n019",
+      "lane": 2,
+      "timeMs": 5625,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n020",
+      "lane": 1,
+      "timeMs": 6094,
+      "type": "hold",
+      "durationMs": 703,
+      "midi": 65
+    },
+    {
+      "id": "cyber_drift_128_n021",
+      "lane": 3,
+      "timeMs": 6328,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n022",
+      "lane": 2,
+      "timeMs": 6563,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n023",
+      "lane": 3,
+      "timeMs": 7031,
+      "type": "hold",
+      "durationMs": 703,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n024",
+      "lane": 0,
+      "timeMs": 7266,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n025",
+      "lane": 1,
+      "timeMs": 7500,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n026",
+      "lane": 0,
+      "timeMs": 7969,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 65,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n027",
+      "lane": 3,
+      "timeMs": 7969,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n028",
+      "lane": 1,
+      "timeMs": 8438,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 70
+    },
+    {
+      "id": "cyber_drift_128_n029",
+      "lane": 2,
+      "timeMs": 8672,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n030",
+      "lane": 3,
+      "timeMs": 8906,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n031",
+      "lane": 1,
+      "timeMs": 9141,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n032",
+      "lane": 2,
+      "timeMs": 9375,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n033",
+      "lane": 0,
+      "timeMs": 9609,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n034",
+      "lane": 1,
+      "timeMs": 9844,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n035",
+      "lane": 3,
+      "timeMs": 9844,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n036",
+      "lane": 2,
+      "timeMs": 10313,
+      "type": "hold",
+      "durationMs": 703,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n037",
+      "lane": 0,
+      "timeMs": 10547,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 64
+    },
+    {
+      "id": "cyber_drift_128_n038",
+      "lane": 1,
+      "timeMs": 10781,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 67
+    },
+    {
+      "id": "cyber_drift_128_n039",
+      "lane": 0,
+      "timeMs": 11250,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 62
+    },
+    {
+      "id": "cyber_drift_128_n040",
+      "lane": 1,
+      "timeMs": 11484,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 65
+    },
+    {
+      "id": "cyber_drift_128_n041",
+      "lane": 2,
+      "timeMs": 11719,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n042",
+      "lane": 3,
+      "timeMs": 11953,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n043",
+      "lane": 2,
+      "timeMs": 12188,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n044",
+      "lane": 1,
+      "timeMs": 12422,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n045",
+      "lane": 0,
+      "timeMs": 12656,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 65
+    },
+    {
+      "id": "cyber_drift_128_n046",
+      "lane": 3,
+      "timeMs": 12891,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n047",
+      "lane": 0,
+      "timeMs": 13125,
+      "type": "hold",
+      "durationMs": 938,
+      "midi": 62
+    },
+    {
+      "id": "cyber_drift_128_n048",
+      "lane": 2,
+      "timeMs": 13359,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n049",
+      "lane": 3,
+      "timeMs": 13594,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n050",
+      "lane": 1,
+      "timeMs": 13828,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n051",
+      "lane": 1,
+      "timeMs": 14297,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 70,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n052",
+      "lane": 2,
+      "timeMs": 14297,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n053",
+      "lane": 0,
+      "timeMs": 14766,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 65,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n054",
+      "lane": 3,
+      "timeMs": 14766,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n055",
+      "lane": 1,
+      "timeMs": 15234,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n056",
+      "lane": 2,
+      "timeMs": 15469,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n057",
+      "lane": 3,
+      "timeMs": 15703,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n058",
+      "lane": 0,
+      "timeMs": 15938,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n059",
+      "lane": 3,
+      "timeMs": 15938,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n060",
+      "lane": 2,
+      "timeMs": 16406,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "cyber_drift_128_n061",
+      "lane": 1,
+      "timeMs": 16641,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n062",
+      "lane": 0,
+      "timeMs": 16875,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n063",
+      "lane": 2,
+      "timeMs": 17109,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n064",
+      "lane": 3,
+      "timeMs": 17344,
+      "type": "hold",
+      "durationMs": 703,
+      "midi": 81
+    },
+    {
+      "id": "cyber_drift_128_n065",
+      "lane": 1,
+      "timeMs": 17578,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n066",
+      "lane": 0,
+      "timeMs": 17813,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 70
+    },
+    {
+      "id": "cyber_drift_128_n067",
+      "lane": 1,
+      "timeMs": 18281,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n068",
+      "lane": 2,
+      "timeMs": 18281,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n069",
+      "lane": 0,
+      "timeMs": 18750,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "cyber_drift_128_n070",
+      "lane": 1,
+      "timeMs": 18984,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "cyber_drift_128_n071",
+      "lane": 2,
+      "timeMs": 19219,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n072",
+      "lane": 3,
+      "timeMs": 19453,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n073",
+      "lane": 1,
+      "timeMs": 19688,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n074",
+      "lane": 3,
+      "timeMs": 19688,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n075",
+      "lane": 0,
+      "timeMs": 20156,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n076",
+      "lane": 2,
+      "timeMs": 20156,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n077",
+      "lane": 1,
+      "timeMs": 20625,
+      "type": "hold",
+      "durationMs": 703,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n078",
+      "lane": 3,
+      "timeMs": 20859,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81
+    },
+    {
+      "id": "cyber_drift_128_n079",
+      "lane": 0,
+      "timeMs": 21094,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n080",
+      "lane": 2,
+      "timeMs": 21563,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 77
+    },
+    {
+      "id": "cyber_drift_128_n081",
+      "lane": 1,
+      "timeMs": 21797,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "cyber_drift_128_n082",
+      "lane": 0,
+      "timeMs": 22031,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "cyber_drift_128_n083",
+      "lane": 3,
+      "timeMs": 22266,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "cyber_drift_128_n084",
+      "lane": 0,
+      "timeMs": 22500,
+      "type": "hold",
+      "durationMs": 938,
+      "midi": 62,
+      "chord": true
+    },
+    {
+      "id": "cyber_drift_128_n085",
+      "lane": 3,
+      "timeMs": 22500,
+      "type": "hold",
+      "durationMs": 938,
+      "midi": 74,
+      "chord": true
+    }
+  ]
+}

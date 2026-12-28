@@ -1,0 +1,412 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "neon_pulse_105",
+  "title": "霓虹脉搏 Neon Pulse",
+  "subtitle": "Synthwave Groove · 入门基准短曲",
+  "difficulty": "STANDARD",
+  "bpm": 105,
+  "key": "A Minor",
+  "accentColor": "#22d3ee",
+  "synthProfile": {
+    "leadWave": "triangle",
+    "bassWave": "sawtooth",
+    "bars": 8,
+    "chordProgression": [
+      45,
+      41,
+      48,
+      43
+    ]
+  },
+  "durationMs": 19800,
+  "stats": {
+    "totalNotes": 46,
+    "tapNotes": 40,
+    "holdNotes": 6,
+    "chordGroups": 7
+  },
+  "notes": [
+    {
+      "id": "neon_pulse_105_n001",
+      "lane": 0,
+      "timeMs": 1143,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "neon_pulse_105_n002",
+      "lane": 1,
+      "timeMs": 1714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n003",
+      "lane": 2,
+      "timeMs": 2286,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n004",
+      "lane": 3,
+      "timeMs": 2857,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "neon_pulse_105_n005",
+      "lane": 2,
+      "timeMs": 3429,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n006",
+      "lane": 1,
+      "timeMs": 3714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "neon_pulse_105_n007",
+      "lane": 0,
+      "timeMs": 4000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n008",
+      "lane": 0,
+      "timeMs": 4571,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n009",
+      "lane": 3,
+      "timeMs": 4571,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n010",
+      "lane": 1,
+      "timeMs": 5143,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n011",
+      "lane": 1,
+      "timeMs": 5714,
+      "type": "hold",
+      "durationMs": 857,
+      "midi": 69
+    },
+    {
+      "id": "neon_pulse_105_n012",
+      "lane": 3,
+      "timeMs": 6000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n013",
+      "lane": 2,
+      "timeMs": 6857,
+      "type": "hold",
+      "durationMs": 857,
+      "midi": 74
+    },
+    {
+      "id": "neon_pulse_105_n014",
+      "lane": 0,
+      "timeMs": 7143,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n015",
+      "lane": 1,
+      "timeMs": 8000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n016",
+      "lane": 2,
+      "timeMs": 8000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n017",
+      "lane": 3,
+      "timeMs": 8571,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "neon_pulse_105_n018",
+      "lane": 2,
+      "timeMs": 8857,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n019",
+      "lane": 1,
+      "timeMs": 9143,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "neon_pulse_105_n020",
+      "lane": 0,
+      "timeMs": 9429,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n021",
+      "lane": 0,
+      "timeMs": 9714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n022",
+      "lane": 3,
+      "timeMs": 9714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n023",
+      "lane": 0,
+      "timeMs": 10286,
+      "type": "hold",
+      "durationMs": 857,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n024",
+      "lane": 2,
+      "timeMs": 10571,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "neon_pulse_105_n025",
+      "lane": 3,
+      "timeMs": 10857,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81
+    },
+    {
+      "id": "neon_pulse_105_n026",
+      "lane": 1,
+      "timeMs": 11429,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n027",
+      "lane": 2,
+      "timeMs": 11714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "neon_pulse_105_n028",
+      "lane": 1,
+      "timeMs": 12000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n029",
+      "lane": 2,
+      "timeMs": 12000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n030",
+      "lane": 3,
+      "timeMs": 12571,
+      "type": "hold",
+      "durationMs": 857,
+      "midi": 79
+    },
+    {
+      "id": "neon_pulse_105_n031",
+      "lane": 1,
+      "timeMs": 12857,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n032",
+      "lane": 0,
+      "timeMs": 13143,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "neon_pulse_105_n033",
+      "lane": 0,
+      "timeMs": 13714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n034",
+      "lane": 2,
+      "timeMs": 13714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n035",
+      "lane": 1,
+      "timeMs": 14286,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n036",
+      "lane": 3,
+      "timeMs": 14286,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n037",
+      "lane": 0,
+      "timeMs": 14857,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 69
+    },
+    {
+      "id": "neon_pulse_105_n038",
+      "lane": 1,
+      "timeMs": 15143,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 72
+    },
+    {
+      "id": "neon_pulse_105_n039",
+      "lane": 2,
+      "timeMs": 15429,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n040",
+      "lane": 3,
+      "timeMs": 15714,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 81
+    },
+    {
+      "id": "neon_pulse_105_n041",
+      "lane": 2,
+      "timeMs": 16000,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 79
+    },
+    {
+      "id": "neon_pulse_105_n042",
+      "lane": 1,
+      "timeMs": 16286,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n043",
+      "lane": 0,
+      "timeMs": 16571,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 74
+    },
+    {
+      "id": "neon_pulse_105_n044",
+      "lane": 3,
+      "timeMs": 16857,
+      "type": "tap",
+      "durationMs": 0,
+      "midi": 76
+    },
+    {
+      "id": "neon_pulse_105_n045",
+      "lane": 0,
+      "timeMs": 17143,
+      "type": "hold",
+      "durationMs": 1000,
+      "midi": 69,
+      "chord": true
+    },
+    {
+      "id": "neon_pulse_105_n046",
+      "lane": 3,
+      "timeMs": 17143,
+      "type": "hold",
+      "durationMs": 1000,
+      "midi": 81,
+      "chord": true
+    }
+  ]
+}

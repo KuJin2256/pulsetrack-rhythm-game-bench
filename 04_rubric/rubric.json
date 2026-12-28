@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "problem_id": 10134,
+  "title": "脉律光轨 PulseTrack — 三维二元验收 Rubric",
+  "scenario": "B1 Visual Coding 网页游戏 · 节奏音游 · 困难",
+  "pass_policy": "All 14 binary (Yes/No) criteria must pass with exit code 0 and zero console/page errors.",
+  "dimensions": {
+    "visual": [
+      {
+        "id": "VIS-01",
+        "title": "1280×720 视口零溢出与三栏均衡排布",
+        "requirement_ref": "round1_core_rhythm.md#1",
+        "criterion": "在 1280×720 视口下，页面无横向与纵向滚动溢出（scrollWidth <= innerWidth 且 scrollHeight <= innerHeight），左中右三栏无遮挡截断。",
+        "verification": "verify_ui.mjs 几何测量 + 人工核查 01_title_chart_select.png"
+      },
+      {
+        "id": "VIS-02",
+        "title": "4 轨透视舞台、判定线与多形态音符清晰可辨",
+        "requirement_ref": "round1_core_rhythm.md#1, round2_hold_chord_calibration.md#1-2",
+        "criterion": "中央 Canvas 非空渲染，4 轨透视高速路与发光判定线居中清晰，Tap 外青内粉配色、Hold 发光长柱与 Chord 金色连接桥肉眼辨识明确。",
+        "verification": "verify_ui.mjs Canvas 像素抽样 + 人工核查 02_gameplay_active_combo.png 与 03_hold_chord_calibration.png"
+      },
+      {
+        "id": "VIS-03",
+        "title": "选曲/流速/AutoPlay/暂停按钮激活高亮态明确切换",
+        "requirement_ref": "round2_hold_chord_calibration.md#3, round3_charts_results_polish.md#1-2",
+        "criterion": "点击选曲卡片、1.0x–2.5x 流速、AutoPlay 与暂停按钮时，目标按钮的 aria-pressed 与真实计算样式（背景色/边框色）同步切换为高对比激活态。",
+        "verification": "verify_ui.mjs getComputedStyle 对比断言 + 截图核查"
+      },
+      {
+        "id": "VIS-04",
+        "title": "命中光效、Early/Late 偏移条与结算复盘面板完整可读",
+        "requirement_ref": "round2_hold_chord_calibration.md#4, round3_charts_results_polish.md#3",
+        "criterion": "游玩中命中光爆/连击大字与底部 Early/Late 偏移刻度清晰可见；曲终自动弹出居中结算浮层，S/A/B/C 评级、得分、准确率与四档分布条完整无裁剪。",
+        "verification": "verify_ui.mjs DOM 可见性断言 + 人工核查 02_gameplay_active_combo.png 与 04_results_autoplay_s_rank.png"
+      }
+    ],
+    "functional": [
+      {
+        "id": "FUNC-01",
+        "title": "3 首原创多 BPM 谱面自由切换且数据一致",
+        "requirement_ref": "round3_charts_results_polish.md#1",
+        "criterion": "可在 105 / 128 / 152 BPM 三首谱面间无缝切换，BPM 与物量实时同步更新，且 03_reference_solution 内置谱面与 02_inputs/charts/*.json 逐字节一致。",
+        "verification": "verify_rubric.mjs 哈希一致性校验 + verify_ui.mjs 选曲交互"
+      },
+      {
+        "id": "FUNC-02",
+        "title": "D/F/J/K 键位与琴键实时响应毫秒判定",
+        "requirement_ref": "round1_core_rhythm.md#3",
+        "criterion": "演奏中按下 D/F/J/K 键即时触发对应轨道光束、音符判定、得分累加、连击增长与 Early/Late 偏移刻度更新。",
+        "verification": "verify_ui.mjs 模拟真实按键节奏触发并断言分数、连击与刻度变化"
+      },
+      {
+        "id": "FUNC-03",
+        "title": "Hold 长按持续加分与早松断连、Chord 双押同步触发",
+        "requirement_ref": "round2_hold_chord_calibration.md#1-2",
+        "criterion": "Hold 头部命中后持续按住产生持续加分并完整收尾，中途提前超 100ms 松开则判 Bad 并重置 Combo；同时间戳 Chord 双轨同时触发互不吞键。",
+        "verification": "verify_rubric.mjs Hold/Chord 专项单测 + verify_ui.mjs Hold 持续加分断言"
+      },
+      {
+        "id": "FUNC-04",
+        "title": "暂停冻结时钟与重开彻底清零状态",
+        "requirement_ref": "round3_charts_results_polish.md#2",
+        "criterion": "点击暂停后状态切为 paused 且 currentTimeMs 保持冻结；点击重新开始后 score、combo、maxCombo 与四档判定全部归零并重新开始。",
+        "verification": "verify_ui.mjs 暂停冻结时间校验 + 重开清零断言"
+      },
+      {
+        "id": "FUNC-05",
+        "title": "音频偏移校准滑块、流速调节与 AutoPlay 生效",
+        "requirement_ref": "round2_hold_chord_calibration.md#3, round3_charts_results_polish.md#2",
+        "criterion": "音频偏移滑块可在 -100ms..+100ms 间调节并一键归零，流速可在 1.0x–2.5x 间切换，AutoPlay 开启后全程精准自动演奏并触发结算。",
+        "verification": "verify_ui.mjs 控件联动与 AutoPlay 全曲验证"
+      }
+    ],
+    "quantitative": [
+      {
+        "id": "QUANT-01",
+        "title": "毫秒判定窗口边界 100% 精确",
+        "requirement_ref": "round1_core_rhythm.md#3",
+        "criterion": "零 DOM 核心单测验证 Δt=0/±35ms 判 Perfect、±36/±80ms 判 Good、±81/±130ms 判 Bad、±135ms 判 Miss，零误差通过。",
+        "verification": "verify_rubric.mjs 边界用例集"
+      },
+      {
+        "id": "QUANT-02",
+        "title": "3 份谱面合法性与零同轨重叠校验",
+        "requirement_ref": "round3_charts_results_polish.md#1",
+        "criterion": "3 份原创 JSON 谱面全部通过 schema 校验、时间戳递增、Hold durationMs > 0 且无任何同轨音符重叠，且均含 Tap/Hold/Chord 三类元素。",
+        "verification": "verify_rubric.mjs 谱面校验器"
+      },
+      {
+        "id": "QUANT-03",
+        "title": "AutoPlay 完整跑完短曲准确率 === 100% 且 Miss === 0",
+        "requirement_ref": "round3_charts_results_polish.md#2-3",
+        "criterion": "Playwright 真实浏览器下开启 AutoPlay 跑完 01_neon_pulse_105bpm 全曲后，window.__RHYTHM_STATE__.accuracy === 100、judgements.miss === 0、grade === 'S' 且 maxCombo === totalNotes。",
+        "verification": "verify_ui.mjs 全曲实跑断言"
+      },
+      {
+        "id": "QUANT-04",
+        "title": "全流程零运行时错误与只读探针完备",
+        "requirement_ref": "round3_charts_results_polish.md#4",
+        "criterion": "干净环境构建与 Playwright 全流程交互中 console.error === 0 且 pageerror === 0，window.__RHYTHM_STATE__ 字段完整且冻结不可变。",
+        "verification": "verify_ui.mjs 错误监听器与探针断言"
+      },
+      {
+        "id": "QUANT-05",
+        "title": "仓库四件套结构与 SHA-256 指纹零失配",
+        "requirement_ref": "acceptance_criteria#1,4,5",
+        "criterion": "01_prompt、02_inputs、03_reference_solution、04_rubric 与合规文档齐全，metadata.json 锁定 problem_id === 10134，manifest.sha256 校验 mismatched === 0。",
+        "verification": "check_scope_and_manifest.mjs -> evidence/scope_report.json"
+      }
+    ]
+  }
+}

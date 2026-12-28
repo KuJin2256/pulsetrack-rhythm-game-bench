@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "problem_id": 10134,
+  "task_code": "B1-VC-RHYTHM-01207",
+  "category": "B1 Visual Coding 网页游戏",
+  "scenario": "节奏音游",
+  "difficulty": "hard",
+  "codename": "PulseTrack",
+  "title": "脉律光轨 PulseTrack",
+  "runtime_dependencies": [],
+  "dev_dependencies": {
+    "03_reference_solution": {
+      "vite": "^6.0.0"
+    },
+    "04_rubric": {
+      "playwright": "^1.50.0"
+    }
+  },
+  "charts": [
+    {
+      "id": "neon_pulse_105",
+      "file": "02_inputs/charts/01_neon_pulse_105bpm.json",
+      "bpm": 105,
+      "difficulty": "STANDARD",
+      "totalNotes": 46
+    },
+    {
+      "id": "cyber_drift_128",
+      "file": "02_inputs/charts/02_cyber_drift_128bpm.json",
+      "bpm": 128,
+      "difficulty": "HARD",
+      "totalNotes": 85
+    },
+    {
+      "id": "hyper_rail_152",
+      "file": "02_inputs/charts/03_hyper_rail_152bpm.json",
+      "bpm": 152,
+      "difficulty": "EXPERT",
+      "totalNotes": 105
+    }
+  ],
+  "license": "MIT",
+  "rights_grant": {
+    "ai_training": true,
+    "ai_evaluation": true,
+    "modification_and_derivative_works": true,
+    "commercial_use": true
+  },
+  "zero_cross_order_reuse": true,
+  "contains_pii_or_secrets": false
+}
